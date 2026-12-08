@@ -9,7 +9,7 @@ def index():
 @app.route('/success/<name>')
 def success(name):
    return 'welcome %s' % name
-jn
+
 @app.route('/login', methods=['POST', 'GET'])
 def login():
    if request.method == 'POST':
